@@ -2,7 +2,7 @@
 # AdMob 게시자 ID를 받으면 아래 줄의 주석(#)을 지우고 pub-XXXXXXXXXXXXXXXX를 실제 값으로 바꾼다.
 # google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
 
-# Unity Ads (조직 Playmoru, Core ID 14569826591313). 원본: Unity Cloud → Monetization → Settings → Organization → App-ads.txt (2026-10-30 복사).
+# Unity Ads (조직 Playmoru, Core ID 14569826591313). 원본: Unity Cloud → Monetization → Settings → Organization → App-ads.txt (2026-10-30 복사, 2026-12-23 누락 2줄 추가).
 # Unity가 목록을 바꾸면 대시보드에 "missing authorized sellers"로 표시된다. 그때 아래를 다시 복사한다.
 unity.com, 160097101, DIRECT, 96cabb5fbdde37a7
 adwmg.com, 159512, RESELLER, c9688a22012618e7
@@ -66,6 +66,7 @@ openx.com, 561446248, RESELLER, 6a698e2ec38604c6
 openx.com, 563905670, RESELLER, 6a698e2ec38604c6
 openx.com, 565175463, RESELLER, 6a698e2ec38604c6
 opera.com, pub6148735850944, RESELLER, 55a0c5fd61378de3
+playdigo.com, 1965, RESELLER
 playwire.com, 1018531, RESELLER
 pokkt.com, 6246, RESELLER, c45702d9311e25fd
 prado.co, 14260, RESELLER
@@ -149,6 +150,7 @@ triplelift.com, 14716, RESELLER, 6c33edb13117fd86
 triplelift.com, 14798, RESELLER, 6c33edb13117fd86
 triplelift.com, 6998, RESELLER, 6c33edb13117fd86
 triplelift.com, 8614, RESELLER, 6c33edb13117fd86
+undertone.com, 4325, RESELLER
 undertone.com, 4108, RESELLER
 verve.com, 1008379, RESELLER, 0c8f5958fc2d6270
 vidazoo.com, 6a3384a48eca8f6ddad62520, RESELLER, b6ada874b4d7d0b2
