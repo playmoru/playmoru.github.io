@@ -12,21 +12,22 @@
 <nav><a href="../">게임</a><a href="../privacy.html">개인정보처리방침</a><a href="../terms.html">이용약관</a><a href="../support.html">지원</a></nav></header>
 
 <h1>등불지기 개인정보처리방침</h1>
-<p class="muted">시행일: 2026-12-11 · 적용 대상: Playmoru의 「등불지기」(Android, <code>com.playmoru.lanternkeeper</code>)<br>
+<p class="muted">시행일: 2026-12-25 · 적용 대상: Playmoru의 「등불지기」(Android, <code>com.playmoru.lanternkeeper</code>)<br>
 <a href="#en">English version below</a></p>
 
 <h2>1. 요약</h2>
 <ul>
 <li>회원 가입이 없고, 이름·이메일·전화번호 같은 개인정보를 직접 수집하지 않습니다.</li>
 <li>게임 진행 데이터는 <strong>기기 안에만</strong> 저장되며 저희 서버로 보내지 않습니다. 저희는 서버를 운영하지 않습니다.</li>
-<li>광고는 Unity Ads가 제공합니다. 현재 버전에서는 Unity Analytics·Remote Config·익명 인증을 사용하지 않습니다.</li>
+<li>광고는 Unity Ads가 제공합니다.</li>
+<li><strong>1.3.2 버전부터</strong> 게임 개선을 위해 Unity Analytics·Remote Config·익명 인증을 사용합니다. <strong>게임 이용 분석에 동의한 경우에만</strong> 시작합니다. 동의하기 전이나 거절한 경우에는 이 세 서비스에 연결하지 않습니다. 1.3.1 이하 버전은 이 서비스를 사용하지 않습니다.</li>
 <li>인앱 결제는 Google Play가 처리합니다. 저희는 카드 정보를 받지 않습니다.</li>
 </ul>
 
 <h2>2. 기기에 저장되는 정보</h2>
 <table>
 <tr><th>항목</th><th>목적</th><th>보관</th></tr>
-<tr><td>게임 저장 데이터(진행, 재화, 장비·정령, 구매한 상품 목록, 광고·통계 선택)와 직전 백업 1개</td><td>게임 진행 유지, 저장 손상 복구, 중복 지급 방지</td><td>기기 안. 앱 삭제 시 삭제</td></tr>
+<tr><td>게임 저장 데이터(진행, 재화, 장비·정령, 구매한 상품 목록, 광고·분석 선택)와 직전 백업 1개</td><td>게임 진행 유지, 저장 손상 복구, 중복 지급 방지</td><td>기기 안. 앱 삭제 시 삭제</td></tr>
 <tr><td>설정(음량, 화면, 조작, 진동)</td><td>설정 유지</td><td>기기 안</td></tr>
 </table>
 
@@ -35,7 +36,8 @@
 <tr><th>서비스</th><th>수집될 수 있는 정보</th><th>목적</th></tr>
 <tr><td>Unity Ads (Unity Technologies)</td><td>IP 주소, 기기·OS 정보, 광고 상호작용, 대략적 위치(IP 기반), 광고 ID(기기가 제공하는 경우), 사용자 식별자, 구매 내역, 앱 진단 정보</td><td>광고 표시·측정, 부정 광고 방지, 앱 기능·분석, 맞춤 광고(허용 시)</td></tr>
 <tr><td>Google Play 결제</td><td>구매 내역, 주문 번호, Google 계정</td><td>인앱 상품 결제·복원·환불</td></tr>
-<tr><td>Unity IAP (결제 라이브러리)</td><td>기기·OS 정보, 대략적 위치, 식별자, 구매 내역, 앱 진단·성능 정보</td><td>결제 처리 및 서비스 분석</td></tr>
+<tr><td>Unity IAP (결제 라이브러리)</td><td>기기·OS 정보, 대략적 위치, 식별자, 구매 내역, 앱 진단·성능 정보</td><td>결제 처리 및 서비스 분석. 결제 서비스 운영에 필요해 게임 이용 분석 동의와 별개로 처리됩니다</td></tr>
+<tr><td>Unity Analytics·Remote Config·Authentication (Unity Technologies)<br>1.3.2 버전부터, <strong>분석에 동의한 경우에만</strong></td><td>무작위로 만든 익명 식별자, 기기·OS 정보, 대략적 위치(IP 기반), 게임 진행과 광고 이용 기록, 구매 기록(상품, 가격, 거래 번호, 영수증), 비교 시험용 그룹 번호</td><td>게임 이용 분석과 개선, 난이도·광고 빈도 같은 설정값 원격 조정</td></tr>
 </table>
 <p>각 서비스의 처리 방식은 해당 회사의 방침을 따릅니다:
 <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity 게임 이용자 개인정보처리방침</a>,
@@ -43,22 +45,25 @@
 <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>.</p>
 
 <h2>4. 국외 이전</h2>
-<p>광고·통계·결제 서비스를 위해 아래 정보가 해외로 전송됩니다(개인정보보호법 제28조의8).</p>
+<p>광고·분석·결제 서비스를 위해 아래 정보가 해외로 전송됩니다(개인정보보호법 제28조의8).</p>
 <table>
 <tr><th>이전받는 자</th><th>국가</th><th>항목</th><th>시기·방법</th><th>목적·보유 기간</th></tr>
 <tr><td>Unity Technologies (Unity Ads·Unity IAP)</td><td>미국</td><td>3절의 Unity Ads·Unity IAP 항목</td><td>광고·결제 SDK가 작동할 때 네트워크로 전송</td><td>광고 표시·측정·부정 방지, 결제 처리·분석. Unity 정책에 따른 기간</td></tr>
+<tr><td>Unity Technologies (Unity Analytics·Remote Config·Authentication)</td><td>미국</td><td>3절의 해당 항목</td><td>1.3.2 버전부터, 분석에 동의한 뒤 게임을 이용할 때 네트워크로 전송</td><td>게임 이용 분석과 개선, 설정값 원격 조정. Unity 정책에 따른 기간</td></tr>
 <tr><td>Google LLC (Google Play 결제)</td><td>미국</td><td>구매 내역, 주문 번호, Google 계정</td><td>구매할 때</td><td>결제·복원·환불. Google 정책에 따른 기간</td></tr>
 </table>
 <p><strong>거부 방법과 영향</strong> 첫 광고 화면에서 일반 광고를 선택하거나 게임 설정 → 소리·정보 → "맞춤형 광고"를 거부로 바꿀 수 있습니다. 선택은 광고 서비스에 바로 전달됩니다. 설정에서 허용을 취소하면 앱을 다시 열 때까지 광고 표시가 중단됩니다. 일반 광고에도 광고 표시에 필요한 데이터가 처리될 수 있습니다.</p>
+<p>게임 이용 분석은 처음에 꺼져 있습니다. 동의하지 않아도 게임·광고·구매·저장을 똑같이 이용할 수 있습니다. 게임 설정 → 소리·정보 → "분석 데이터"에서 언제든 동의하거나 거둘 수 있습니다. 동의를 거두면 그때부터 이용 기록을 새로 모으지 않습니다. 동의 중에 모은 기록은 거두는 때 전송될 수 있습니다. 앱을 다시 켜면 위 세 서비스에 연결하지 않습니다.</p>
 
-<h2>5. 광고 맞춤 설정</h2>
+<h2>5. 광고 맞춤 설정과 분석 동의</h2>
+<p>맞춤형 광고와 게임 이용 분석은 따로 묻습니다. 한쪽을 허용해도 다른 쪽에 동의한 것이 되지 않습니다. 모든 국가에 똑같이 적용합니다. 1.3.1 이하에서 업데이트한 이용자에게도 새로 묻습니다. 설정에서 분석을 이미 꺼 둔 이용자는 거절한 것으로 봅니다.</p>
 <p>처음 실행할 때 맞춤형 광고 허용 여부를 묻고, 게임 설정에서 언제든 바꿀 수 있습니다. Android 설정 → Google → 광고(또는 개인정보 보호 → 광고)에서 광고 ID를 재설정하거나 삭제할 수 있습니다.</p>
 
 <h2>6. 아동</h2>
 <p>이 게임은 만 14세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 고의로 수집하지 않습니다.</p>
 
 <h2>7. 보관 기간·파기·삭제</h2>
-<p>저희는 서버에 이용자 데이터를 보관하지 않으므로 앱을 삭제하면 저희 앱이 만든 데이터는 기기에서 모두 지워집니다. Unity Ads가 처리한 데이터의 삭제는 광고의 개인정보 보호 아이콘에서 요청할 수 있습니다. 아래 이메일로 문의하면 해당 제공자의 절차를 안내합니다. Google이 보관하는 데이터는 <a href="https://myaccount.google.com/data-and-privacy">Google 계정의 데이터 및 개인정보</a>에서 관리할 수 있습니다.</p>
+<p>저희는 서버에 이용자 데이터를 보관하지 않으므로 앱을 삭제하면 저희 앱이 만든 데이터는 기기에서 모두 지워집니다. Unity Ads가 처리한 데이터의 삭제는 광고의 개인정보 보호 아이콘에서 요청할 수 있습니다. Unity Analytics 등 Unity가 처리한 다른 데이터의 삭제는 아래 이메일로 문의하면 해당 제공자의 절차를 안내합니다. Google이 보관하는 데이터는 <a href="https://myaccount.google.com/data-and-privacy">Google 계정의 데이터 및 개인정보</a>에서 관리할 수 있습니다.</p>
 
 <h2>8. 이용자의 권리</h2>
 <p>개인정보의 열람·정정·삭제·처리정지를 아래 이메일로 요청할 수 있으며, 10일 안에 답합니다. 저희가 보관하는 정보가 없는 경우 그 사실을 알려 드리고, Unity·Google이 보관하는 정보는 각 회사의 절차를 안내합니다.</p>
@@ -69,13 +74,14 @@
 
 <hr id="en">
 <h1>Lanternkeeper Privacy Policy</h1>
-<p class="muted">Effective: 2026-12-11 · Applies to “Lanternkeeper” (등불지기) by Playmoru (Android, <code>com.playmoru.lanternkeeper</code>).</p>
+<p class="muted">Effective: 2026-12-25 · Applies to “Lanternkeeper” (등불지기) by Playmoru (Android, <code>com.playmoru.lanternkeeper</code>).</p>
 
 <h2>1. Summary</h2>
 <ul>
 <li>There are no accounts. We do not directly collect personal information such as your name, email or phone number.</li>
 <li>Game progress is stored <strong>only on your device</strong>. We do not operate servers.</li>
-<li>Ads are served by Unity Ads. This version does not use Unity Analytics, Remote Config or anonymous sign-in.</li>
+<li>Ads are served by Unity Ads.</li>
+<li><strong>From version 1.3.2</strong>, we use Unity Analytics, Remote Config and anonymous sign-in to improve the game. They start <strong>only if you agree to game analytics</strong>. Before you answer, or if you decline, the game does not connect to these three services. Versions 1.3.1 and earlier do not use them.</li>
 <li>In-app purchases are processed by Google Play. We never receive your card details.</li>
 </ul>
 
@@ -86,21 +92,24 @@
 <ul>
 <li><strong>Unity Ads</strong> processes IP addresses, device and OS information, ad interactions, approximate location derived from IP, advertising IDs where available, user identifiers, purchase history and app diagnostics. Unity uses these data to serve and measure ads, prevent fraud, support app functionality and analytics, and personalize ads if you allow it.</li>
 <li><strong>Google Play Billing</strong> — purchase history, order ID, Google account; used to process, restore and refund purchases.</li>
-<li><strong>Unity IAP</strong> processes device and OS information, approximate location, identifiers, purchase history, diagnostics and performance data for purchase processing and analytics.</li>
+<li><strong>Unity IAP</strong> processes device and OS information, approximate location, identifiers, purchase history, diagnostics and performance data for purchase processing and analytics. This is needed to run the payment service and is separate from your game analytics choice.</li>
+<li><strong>Unity Analytics, Remote Config and Authentication</strong> (from version 1.3.2, <strong>only if you agree to analytics</strong>) process a randomly generated anonymous ID, device and OS information, approximate location derived from IP, gameplay and ad activity, purchase records (product, price, transaction ID and receipt) and a test group number. We use these data to understand and improve the game and to adjust settings such as difficulty and ad frequency remotely.</li>
 </ul>
 <p>See <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity Game Player and App User Privacy Policy</a>, <a href="https://unity.com/legal/privacy-policy">Unity Privacy Policy</a> and <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 
 <h2>4. International transfers</h2>
 <p>The data listed in section 3 is transmitted to Unity Technologies (USA) and Google LLC (USA) when the relevant services run. The providers retain it according to their policies. You can choose general ads at the first ad prompt or turn off personalized ads in Settings → Sound &amp; Info. The choice is sent to the ad service immediately. If you revoke consent in Settings, ads pause until you reopen the app. General ads can still process data needed to serve ads.</p>
+<p>Game analytics is off at first. If you do not agree, the game, ads, purchases and saves work the same. You can agree or withdraw at any time in Settings → Sound &amp; Info → “Analytics data”. After you withdraw, no new usage records are collected; records collected while you agreed may be sent at that moment. The next time you open the app, it does not connect to the three services above.</p>
 
-<h2>5. Ad personalization</h2>
+<h2>5. Ad personalization and analytics consent</h2>
+<p>We ask about personalized ads and game analytics separately. Allowing one does not mean agreeing to the other. This applies in every country. If you update from version 1.3.1 or earlier, we ask you about analytics. If you had already turned analytics off in Settings, we treat that as declining.</p>
 <p>You are asked on first launch whether to allow personalized ads and can change this in Settings at any time. You can reset or delete your advertising ID in Android settings.</p>
 
 <h2>6. Children</h2>
 <p>This app is not directed to children under 14, and we do not knowingly collect their personal information.</p>
 
 <h2>7. Data deletion</h2>
-<p>We keep no user data on our servers. Uninstalling the app removes the data it created on your device. To request deletion of data processed by Unity Ads, use the privacy icon on an ad. You can email us for help finding the relevant provider's process. Data held by Google can be managed at <a href="https://myaccount.google.com/data-and-privacy">Google Account → Data &amp; privacy</a>.</p>
+<p>We keep no user data on our servers. Uninstalling the app removes the data it created on your device. To request deletion of data processed by Unity Ads, use the privacy icon on an ad. For other data processed by Unity, including Unity Analytics, email us and we will help you find the relevant provider's process. Data held by Google can be managed at <a href="https://myaccount.google.com/data-and-privacy">Google Account → Data &amp; privacy</a>.</p>
 
 <h2>8. Your rights and contact</h2>
 <p>You may request access, correction, deletion or restriction of processing by emailing <a href="mailto:playmoru.studio@gmail.com">playmoru.studio@gmail.com</a>; we reply within 10 days. Privacy officer: Playmoru operator. Changes will be posted here with a new effective date. Terms of Service: <a href="../terms.html">playmoru.github.io/terms.html</a></p>
