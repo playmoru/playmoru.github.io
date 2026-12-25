@@ -12,3 +12,16 @@ h3{font-size:17px;margin:24px 0 6px}
 blockquote{margin:12px 0;padding:8px 16px;border-left:3px solid var(--accent);color:var(--muted)}
 ul,ol{padding-left:20px}
 .table td,.table th{word-break:keep-all}
+.hero{display:flex;gap:24px;align-items:center}
+.hero>div{flex:1;word-break:keep-all}
+.hero video{display:block;height:480px;width:270px;border-radius:12px;border:1px solid var(--line);background:#0d1220}
+.cards{display:none;list-style:none;padding:0;margin:10px 0}
+.cards li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:8px 0;word-break:keep-all;overflow-wrap:anywhere}
+.cards p{margin:2px 0}
+.cards .meta{color:var(--muted);font-size:14px}
+@media (max-width:600px){
+.hero{display:block}
+.hero video{margin:12px auto 0;max-width:100%}
+.table:has(+ .cards){display:none}
+.cards{display:block}
+}

@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>등불지기</title>
+<title>등불지기: 밤을 지키는 픽셀 서바이버</title>
 <meta name="description" content="구한 수호자가 마을에 남고, 다음 밤 위기에 달려오는 한 손 픽셀 서바이버">
 <link rel="canonical" href="https://playmoru.github.io/games/lanternkeeper/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://playmoru.github.io/games/lanternkeeper/">
-<meta property="og:title" content="등불지기">
+<meta property="og:title" content="등불지기: 밤을 지키는 픽셀 서바이버">
 <meta property="og:description" content="구한 수호자가 마을에 남고, 다음 밤 위기에 달려오는 한 손 픽셀 서바이버">
 <meta property="og:image" content="https://playmoru.github.io/games/lanternkeeper/img/feature_1024x500.png">
-<meta property="og:image:alt" content="등불지기">
+<meta property="og:image:alt" content="등불지기: 밤을 지키는 픽셀 서바이버">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="../../style.css">
 <link rel="stylesheet" href="../../games/game.css">
@@ -19,26 +19,40 @@
 <body>
 <main class="game">
 <header><a class="brand" href="../../">Playmoru</a><nav><a href="en/" lang="en">English</a></nav></header>
-<h1>등불지기</h1>
+<div class="hero">
+<div>
+<h1>등불지기: 밤을 지키는 픽셀 서바이버</h1>
 <p class="tagline">구한 수호자가 마을에 남고, 다음 밤 위기에 달려오는 한 손 픽셀 서바이버</p>
 <a class="btn" href="https://play.google.com/store/apps/details?id=com.playmoru.lanternkeeper&amp;utm_source=site&amp;utm_campaign=d02&amp;referrer=utm_source%3Dsite%26utm_campaign%3Dd02">Google Play</a>
+</div>
+<video id="hero" src="img/lanternkeeper-teaser-28s.mp4" poster="img/shot3-combat.png" aria-label="등불지기 플레이 영상" autoplay muted loop playsinline controls></video>
+<script>
+(function (v) {
+  if ((navigator.connection && navigator.connection.saveData) || matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    v.autoplay = false; v.preload = "none"; v.pause(); v.load();
+  }
+})(document.getElementById("hero"));
+</script>
+</div>
 <nav class="toc"><a href="#intro">소개</a><a href="#nights">15개의 밤</a><a href="#weapons">무기와 각성</a><a href="#world">세계와 수호자</a><a href="#story">수호자 이야기 1화 · 축제가 끝나던 밤</a><a href="#join">설치와 문의</a></nav>
 <section id="intro">
 <h2>소개</h2>
 <p>등불이 꺼지면 밤은 끝나지 않아요. 견습 등불지기 루미와 별여우 코코가 되어 그림자에게서 마지막 등불을 지켜 주세요.</p>
 <p>밤의 끝에서 만나는 보스는 혼자 밤을 짊어지다 지친 수호자들입니다. 빛을 되찾은 수호자는 마을로 이사 와서 불 꺼진 집에 불을 켜고, 다음 밤 위험한 순간에 한 번 달려와 함께 싸워요. <strong>혼자 지키지 않아도 된다</strong>는 이야기를 규칙으로 겪는 게임입니다.</p>
-<ul><li><strong>한 손으로 짧게</strong> 화면 어디든 드래그해서 움직이고 공격은 자동이에요.</li><li><strong>고르고 짝 맞추기</strong> 레벨업마다 무기와 패시브를 고르고, 짝을 맞추면 무기가 각성해요.</li><li><strong>15개의 밤, 매번 다른 규칙</strong> 안개, 낙석, 빙판, 거울 분신, 중력 소용돌이, 멈춘 시간…</li><li><strong>내가 밝힌 마을</strong> 구한 수호자 14명이 마을에 남아 매일 놀러 와요.</li></ul>
+<ul><li><strong>한 손으로 쉽게</strong> 화면 어디든 드래그해서 움직이고 공격은 자동이에요.</li><li><strong>고르고 짝 맞추기</strong> 레벨업마다 무기와 패시브를 고르고, 짝을 맞추면 무기가 각성해요.</li><li><strong>15개의 밤, 매번 다른 규칙</strong> 안개, 낙석, 빙판, 거울 분신, 중력 소용돌이, 멈춘 시간…</li><li><strong>내가 밝힌 마을</strong> 구한 수호자 14명이 마을에 남아 매일 놀러 와요.</li></ul>
 <div class="shots"><img src="img/phone_01_33_village.png" alt="마을" loading="lazy"> <img src="img/phone_02_06_battle.png" alt="전투" loading="lazy"> <img src="img/phone_04_07_levelup.png" alt="레벨업 카드" loading="lazy"> <img src="img/phone_03_32_act3_vortex.png" alt="3막 소용돌이" loading="lazy"></div>
 </section>
 <section id="nights">
 <h2>15개의 밤</h2>
 <p>3막으로 이어지는 15개의 밤마다 다른 시련이 기다려요. 밤을 지킬수록 새 무기와 캐릭터가 열립니다. 본편 뒤에는 깊은 밤·끝없는 밤·오늘의 도전·주간 레이드가 있어요.</p>
 <div class="table"><table><thead><tr><th>밤</th><th>막</th><th>이름</th><th>시간</th><th>시련</th><th>한 줄 힌트</th></tr></thead><tbody><tr><td>1</td><td>1막</td><td>시든 들판</td><td>7분</td><td>반딧불 떼</td><td>금빛 반딧불에 닿으면 경험치를 얻어요</td></tr><tr><td>2</td><td>1막</td><td>속삭이는 숲</td><td>8분</td><td>나무와 안개</td><td>나무 사이 길목에서 싸워요. 빛구슬이 있으면 짙은 안개에도 잘 보여요</td></tr><tr><td>3</td><td>1막</td><td>무너진 성채</td><td>9분</td><td>낙석</td><td>붉은 원을 피하세요. 적을 원으로 끌어들이면 한꺼번에!</td></tr><tr><td>4</td><td>1막</td><td>얼어붙은 호수</td><td>10분</td><td>빙판과 눈보라</td><td>미끄러지니 미리 멈춰요. 새벽 장화는 미끄러짐을 줄여요</td></tr><tr><td>5</td><td>1막</td><td>밤의 첨탑</td><td>12분</td><td>균열</td><td>균열을 부수지 않으면 그림자가 계속 나와요</td></tr><tr><td>6</td><td>2막</td><td>잠긴 마을</td><td>12분</td><td>밀물</td><td>물웅덩이 안에서는 모두 느려져요</td></tr><tr><td>7</td><td>2막</td><td>거울 숲</td><td>13분</td><td>거울 분신</td><td>분신은 내 움직임을 거꾸로 따라 해요. 부딪히지 않게!</td></tr><tr><td>8</td><td>2막</td><td>별똥 평원</td><td>14분</td><td>유성우</td><td>큰 별똥이 떨어져요. 별조각은 죽으면 터져요</td></tr><tr><td>9</td><td>2막</td><td>하늘 다리</td><td>15분</td><td>좁은 다리</td><td>빛의 다리 밖은 어둠이에요. 다리를 따라 움직이세요</td></tr><tr><td>10</td><td>2막</td><td>별의 우물</td><td>17분</td><td>별의 우물</td><td>모든 밤의 시련이 차례로 찾아와요</td></tr><tr><td>11</td><td>3막</td><td>별자리 항구</td><td>15분</td><td>유령선 포격</td><td>붉은 띠가 보이면 그 줄에서 벗어나세요</td></tr><tr><td>12</td><td>3막</td><td>가라앉은 서고</td><td>15분</td><td>중력 소용돌이</td><td>소용돌이가 모두를 빨아들여요. 적을 모아 한꺼번에!</td></tr><tr><td>13</td><td>3막</td><td>실의 숲</td><td>16분</td><td>거미줄</td><td>거미줄을 밟으면 크게 느려져요</td></tr><tr><td>14</td><td>3막</td><td>시계탑</td><td>16분</td><td>멈춘 시간</td><td>시간이 멈추면 공격 기회! 그 뒤엔 적이 빨라져요</td></tr><tr><td>15</td><td>3막</td><td>직조공의 베틀</td><td>16분</td><td>직조공의 베틀</td><td>별의 바다의 모든 시련이 찾아와요</td></tr></tbody></table></div>
+<ul class="cards"><li><p class="meta">1번째 밤 · 1막 · 7분</p><p><strong>시든 들판</strong></p><p>반딧불 떼</p><p>금빛 반딧불에 닿으면 경험치를 얻어요</p></li><li><p class="meta">2번째 밤 · 1막 · 8분</p><p><strong>속삭이는 숲</strong></p><p>나무와 안개</p><p>나무 사이 길목에서 싸워요. 빛구슬이 있으면 짙은 안개에도 잘 보여요</p></li><li><p class="meta">3번째 밤 · 1막 · 9분</p><p><strong>무너진 성채</strong></p><p>낙석</p><p>붉은 원을 피하세요. 적을 원으로 끌어들이면 한꺼번에!</p></li><li><p class="meta">4번째 밤 · 1막 · 10분</p><p><strong>얼어붙은 호수</strong></p><p>빙판과 눈보라</p><p>미끄러지니 미리 멈춰요. 새벽 장화는 미끄러짐을 줄여요</p></li><li><p class="meta">5번째 밤 · 1막 · 12분</p><p><strong>밤의 첨탑</strong></p><p>균열</p><p>균열을 부수지 않으면 그림자가 계속 나와요</p></li><li><p class="meta">6번째 밤 · 2막 · 12분</p><p><strong>잠긴 마을</strong></p><p>밀물</p><p>물웅덩이 안에서는 모두 느려져요</p></li><li><p class="meta">7번째 밤 · 2막 · 13분</p><p><strong>거울 숲</strong></p><p>거울 분신</p><p>분신은 내 움직임을 거꾸로 따라 해요. 부딪히지 않게!</p></li><li><p class="meta">8번째 밤 · 2막 · 14분</p><p><strong>별똥 평원</strong></p><p>유성우</p><p>큰 별똥이 떨어져요. 별조각은 죽으면 터져요</p></li><li><p class="meta">9번째 밤 · 2막 · 15분</p><p><strong>하늘 다리</strong></p><p>좁은 다리</p><p>빛의 다리 밖은 어둠이에요. 다리를 따라 움직이세요</p></li><li><p class="meta">10번째 밤 · 2막 · 17분</p><p><strong>별의 우물</strong></p><p>별의 우물</p><p>모든 밤의 시련이 차례로 찾아와요</p></li><li><p class="meta">11번째 밤 · 3막 · 15분</p><p><strong>별자리 항구</strong></p><p>유령선 포격</p><p>붉은 띠가 보이면 그 줄에서 벗어나세요</p></li><li><p class="meta">12번째 밤 · 3막 · 15분</p><p><strong>가라앉은 서고</strong></p><p>중력 소용돌이</p><p>소용돌이가 모두를 빨아들여요. 적을 모아 한꺼번에!</p></li><li><p class="meta">13번째 밤 · 3막 · 16분</p><p><strong>실의 숲</strong></p><p>거미줄</p><p>거미줄을 밟으면 크게 느려져요</p></li><li><p class="meta">14번째 밤 · 3막 · 16분</p><p><strong>시계탑</strong></p><p>멈춘 시간</p><p>시간이 멈추면 공격 기회! 그 뒤엔 적이 빨라져요</p></li><li><p class="meta">15번째 밤 · 3막 · 16분</p><p><strong>직조공의 베틀</strong></p><p>직조공의 베틀</p><p>별의 바다의 모든 시련이 찾아와요</p></li></ul>
 </section>
 <section id="weapons">
 <h2>무기와 각성</h2>
 <p>무기는 최대 4개까지 들 수 있어요. 무기를 충분히 키우고 <strong>각성 짝</strong> 패시브를 함께 가지면 레벨업 카드에 각성이 나타나요.</p>
 <div class="table"><table><thead><tr><th>무기</th><th>효과</th><th>해금</th><th>각성 짝</th><th>각성</th></tr></thead><tbody><tr><td>등불 빛탄</td><td>가장 가까운 적에게 빛탄을 쏩니다.</td><td>처음부터</td><td>긴 심지</td><td><strong>태양 화살</strong> 빛탄 5발이 적 4마리를 꿰뚫습니다.</td></tr><tr><td>빛구슬 고리</td><td>빛구슬이 주위를 돌며 닿는 적을 칩니다.</td><td>처음부터</td><td>맑은 등피</td><td><strong>별자리 궤도</strong> 커다란 별구슬 6개가 쉬지 않고 돕니다.</td></tr><tr><td>온기</td><td>주변의 적에게 0.5초마다 피해를 줍니다.</td><td>처음부터</td><td>따뜻한 망토</td><td><strong>모닥불 심장</strong> 넓은 불꽃이 적을 태우고 느리게 만듭니다.</td></tr><tr><td>별똥</td><td>화면 안의 적에게 별똥이 떨어져 폭발합니다.</td><td>1번째 밤 뒤</td><td>기름병</td><td><strong>유성우</strong> 별똥 6개가 쉴 새 없이 쏟아집니다.</td></tr><tr><td>반딧불 번개</td><td>적 사이를 튀어 다니는 번개를 날립니다.</td><td>2번째 밤 뒤</td><td>자석 돌</td><td><strong>반딧불 떼</strong> 번개 두 갈래가 8번씩 튑니다.</td></tr><tr><td>초승달</td><td>이동 방향으로 던지면 돌아오는 부메랑. 적을 꿰뚫습니다.</td><td>3번째 밤 뒤</td><td>새벽 장화</td><td><strong>만월</strong> 거대한 보름달 4개가 오가며 쓸어 버립니다.</td></tr><tr><td>새벽 종</td><td>퍼져 나가는 종소리가 주변 적을 세게 밀쳐 냅니다.</td><td>4번째 밤 뒤</td><td>수호 부적</td><td><strong>대성당의 종</strong> 종이 두 번 울리고 넓은 범위를 휩씁니다.</td></tr><tr><td>빛창</td><td>가장 가까운 적 쪽으로 모든 것을 꿰뚫는 광선을 쏩니다.</td><td>5번째 밤 뒤</td><td>네잎 클로버</td><td><strong>천상의 창</strong> 굵은 광선 세 줄이 화면을 가릅니다.</td></tr></tbody></table></div>
+<ul class="cards"><li><p class="meta">처음부터</p><p><strong>등불 빛탄</strong></p><p>가장 가까운 적에게 빛탄을 쏩니다.</p><p>각성 짝: 긴 심지</p><p>각성: <strong>태양 화살</strong> 빛탄 5발이 적 4마리를 꿰뚫습니다.</p></li><li><p class="meta">처음부터</p><p><strong>빛구슬 고리</strong></p><p>빛구슬이 주위를 돌며 닿는 적을 칩니다.</p><p>각성 짝: 맑은 등피</p><p>각성: <strong>별자리 궤도</strong> 커다란 별구슬 6개가 쉬지 않고 돕니다.</p></li><li><p class="meta">처음부터</p><p><strong>온기</strong></p><p>주변의 적에게 0.5초마다 피해를 줍니다.</p><p>각성 짝: 따뜻한 망토</p><p>각성: <strong>모닥불 심장</strong> 넓은 불꽃이 적을 태우고 느리게 만듭니다.</p></li><li><p class="meta">1번째 밤 뒤</p><p><strong>별똥</strong></p><p>화면 안의 적에게 별똥이 떨어져 폭발합니다.</p><p>각성 짝: 기름병</p><p>각성: <strong>유성우</strong> 별똥 6개가 쉴 새 없이 쏟아집니다.</p></li><li><p class="meta">2번째 밤 뒤</p><p><strong>반딧불 번개</strong></p><p>적 사이를 튀어 다니는 번개를 날립니다.</p><p>각성 짝: 자석 돌</p><p>각성: <strong>반딧불 떼</strong> 번개 두 갈래가 8번씩 튑니다.</p></li><li><p class="meta">3번째 밤 뒤</p><p><strong>초승달</strong></p><p>이동 방향으로 던지면 돌아오는 부메랑. 적을 꿰뚫습니다.</p><p>각성 짝: 새벽 장화</p><p>각성: <strong>만월</strong> 거대한 보름달 4개가 오가며 쓸어 버립니다.</p></li><li><p class="meta">4번째 밤 뒤</p><p><strong>새벽 종</strong></p><p>퍼져 나가는 종소리가 주변 적을 세게 밀쳐 냅니다.</p><p>각성 짝: 수호 부적</p><p>각성: <strong>대성당의 종</strong> 종이 두 번 울리고 넓은 범위를 휩씁니다.</p></li><li><p class="meta">5번째 밤 뒤</p><p><strong>빛창</strong></p><p>가장 가까운 적 쪽으로 모든 것을 꿰뚫는 광선을 쏩니다.</p><p>각성 짝: 네잎 클로버</p><p>각성: <strong>천상의 창</strong> 굵은 광선 세 줄이 화면을 가릅니다.</p></li></ul>
 <h3>패시브</h3>
 <div class="table"><table><thead><tr><th>패시브</th><th>효과</th></tr></thead><tbody><tr><td>긴 심지</td><td>공격력 +10%</td></tr><tr><td>맑은 등피</td><td>쿨다운 -7%</td></tr><tr><td>기름병</td><td>공격 범위 +10%</td></tr><tr><td>새벽 장화</td><td>이동 속도 +7%</td></tr><tr><td>자석 돌</td><td>획득 범위 +30%</td></tr><tr><td>따뜻한 망토</td><td>최대 체력 +15, 초당 회복 +0.2</td></tr><tr><td>수호 부적</td><td>받는 피해 -1</td></tr><tr><td>네잎 클로버</td><td>치명타 확률 +4%</td></tr></tbody></table></div>
 <h3>캐릭터</h3>
@@ -52,6 +66,7 @@
 <blockquote>&quot;나눠 들면 덜 무거워요. 혼자 지키지 않아도 돼요.&quot;</blockquote>
 <p>빛을 돌려받은 수호자는 등불 마을로 이사 와요. 집마다 자리가 있고, 판마다 한 번 마을에서 고른 수호자가 달려와 자기만의 기술로 도와줘요. 인연이 쌓이면 수호자의 옛 기억이 한 줄씩 열려요.</p>
 <div class="table"><table><thead><tr><th>밤</th><th>수호자</th><th>마을의 자리</th><th>도움 기술</th></tr></thead><tbody><tr><td>1</td><td>방울 왕</td><td>방울 연못</td><td>방울 방패</td></tr><tr><td>2</td><td>잿빛 늑대</td><td>마을 어귀</td><td>길잡이 돌진</td></tr><tr><td>3</td><td>옛 기사단장</td><td>성채 훈련장</td><td>검의 원진</td></tr><tr><td>4</td><td>서리 마녀</td><td>얼음 호숫가</td><td>서리 숨결</td></tr><tr><td>6</td><td>우물지기 할머니</td><td>우물가 정원</td><td>우물 물결</td></tr><tr><td>7</td><td>거울 기사</td><td>거울 숲 입구</td><td>되비침</td></tr><tr><td>8</td><td>별똥 거인</td><td>별 관측대</td><td>별똥비</td></tr><tr><td>9</td><td>하늘 뱀</td><td>하늘 다리 끝</td><td>휘감기</td></tr><tr><td>10</td><td>심연</td><td>밤하늘 별자리</td><td>나눠 삼키기</td></tr><tr><td>11</td><td>유령 선장</td><td>별자리 항구</td><td>일제 포격</td></tr><tr><td>12</td><td>책벌레 여왕</td><td>가라앉은 서고</td><td>책장 폭풍</td></tr><tr><td>13</td><td>실 거미</td><td>실 공방</td><td>실 묶기</td></tr><tr><td>14</td><td>시계 기사</td><td>시계탑</td><td>멈춘 시간</td></tr><tr><td>15</td><td>직조공</td><td>별자리 베틀</td><td>실로 꿰매기</td></tr></tbody></table></div>
+<ul class="cards"><li><p class="meta">1번째 밤</p><p><strong>방울 왕</strong></p><p>마을의 자리: 방울 연못</p><p>도움 기술: 방울 방패</p></li><li><p class="meta">2번째 밤</p><p><strong>잿빛 늑대</strong></p><p>마을의 자리: 마을 어귀</p><p>도움 기술: 길잡이 돌진</p></li><li><p class="meta">3번째 밤</p><p><strong>옛 기사단장</strong></p><p>마을의 자리: 성채 훈련장</p><p>도움 기술: 검의 원진</p></li><li><p class="meta">4번째 밤</p><p><strong>서리 마녀</strong></p><p>마을의 자리: 얼음 호숫가</p><p>도움 기술: 서리 숨결</p></li><li><p class="meta">6번째 밤</p><p><strong>우물지기 할머니</strong></p><p>마을의 자리: 우물가 정원</p><p>도움 기술: 우물 물결</p></li><li><p class="meta">7번째 밤</p><p><strong>거울 기사</strong></p><p>마을의 자리: 거울 숲 입구</p><p>도움 기술: 되비침</p></li><li><p class="meta">8번째 밤</p><p><strong>별똥 거인</strong></p><p>마을의 자리: 별 관측대</p><p>도움 기술: 별똥비</p></li><li><p class="meta">9번째 밤</p><p><strong>하늘 뱀</strong></p><p>마을의 자리: 하늘 다리 끝</p><p>도움 기술: 휘감기</p></li><li><p class="meta">10번째 밤</p><p><strong>심연</strong></p><p>마을의 자리: 밤하늘 별자리</p><p>도움 기술: 나눠 삼키기</p></li><li><p class="meta">11번째 밤</p><p><strong>유령 선장</strong></p><p>마을의 자리: 별자리 항구</p><p>도움 기술: 일제 포격</p></li><li><p class="meta">12번째 밤</p><p><strong>책벌레 여왕</strong></p><p>마을의 자리: 가라앉은 서고</p><p>도움 기술: 책장 폭풍</p></li><li><p class="meta">13번째 밤</p><p><strong>실 거미</strong></p><p>마을의 자리: 실 공방</p><p>도움 기술: 실 묶기</p></li><li><p class="meta">14번째 밤</p><p><strong>시계 기사</strong></p><p>마을의 자리: 시계탑</p><p>도움 기술: 멈춘 시간</p></li><li><p class="meta">15번째 밤</p><p><strong>직조공</strong></p><p>마을의 자리: 별자리 베틀</p><p>도움 기술: 실로 꿰매기</p></li></ul>
 </section>
 <section id="story">
 <h2>수호자 이야기 1화 · 축제가 끝나던 밤</h2>
@@ -85,7 +100,7 @@
 <p>조작이나 첫 밤에서 헷갈린 점은 <a href="mailto:playmoru.studio@gmail.com">playmoru.studio@gmail.com</a>으로 알려 주세요.</p>
 <p>이 게임은 무료이며 광고와 앱 내 구매가 포함됩니다. AI 어시스턴트(Anthropic의 Claude)의 도움으로 개발되었고, 게임 실행 중에는 AI를 사용하지 않습니다.</p>
 </section>
-<footer>© Playmoru · <a href="../../support.html">Support</a> · <a href="../../privacy/lanternkeeper.html">Privacy</a></footer>
+<footer>© Playmoru · <a href="../../support.html">Support</a> · <a href="../../privacy/lanternkeeper.html">Privacy</a> · <a href="https://x.com/playmorustudio" target="_blank" rel="me noopener">X @playmorustudio</a></footer>
 </main>
 </body>
 </html>
