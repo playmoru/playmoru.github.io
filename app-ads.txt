@@ -2,6 +2,9 @@
 # AdMob 게시자 ID를 받으면 아래 줄의 주석(#)을 지우고 pub-XXXXXXXXXXXXXXXX를 실제 값으로 바꾼다.
 # google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
 
+# 게시자의 사업용 도메인. 이 줄은 파일에 하나만 둔다. https://docs.unity.com/en-us/grow/ads/optimization/app-ads-txt
+OWNERDOMAIN=playmoru.github.io
+
 # Unity Ads (조직 Playmoru, Core ID 14569826591313). 원본: Unity Cloud → Monetization → Settings → Organization → App-ads.txt (2026-10-30 복사, 2026-12-23 누락 2줄 추가).
 # Unity가 목록을 바꾸면 대시보드에 "missing authorized sellers"로 표시된다. 그때 아래를 다시 복사한다.
 unity.com, 160097101, DIRECT, 96cabb5fbdde37a7
